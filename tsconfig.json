@@ -3,6 +3,6 @@
   "compilerOptions": {
     "types": ["jest"]
   },
-  "include": ["**/*.ts", "**/*.tsx"],
+  "include": ["**/*.ts", "**/*.tsx", "src/navigation/AppNavigator.js", "src/components/AppButton.js", "src/components/AppText.jsx", "src/utils/validators.js", "src/constants/Colors.js", "src/constants/Layout.js", "src/constants/Typography.js", "src/constants/Regex.js", "src/screens/SplashScreen.js", "src/screens/LoginScreen.js", "src/screens/HomeScreen.js", "src/screens/DetailsScreen.js", "App.js"],
   "exclude": ["**/node_modules", "**/Pods"]
 }
